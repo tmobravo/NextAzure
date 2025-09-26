@@ -1,0 +1,2 @@
+# NextAzure
+Next.js app
